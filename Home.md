@@ -25,3 +25,8 @@ public partial class Form1 : Form
 }
 ```
 ## Wiki sections
+1. [Instalation](https://github.com/LuanRoger/NetMsixUpdaterFormsComponent/wiki/2.-Instalation)
+2. [UpdateForm](https://github.com/LuanRoger/NetMsixUpdaterFormsComponent/wiki/3.-UpdateForm)
+3. [MandatoryType](https://github.com/LuanRoger/NetMsixUpdaterFormsComponent/wiki/4.-MandatoryType)
+
+### See also in [NuGet](https://www.nuget.org/packages/NetMsixUpdaterFormsComponent)
